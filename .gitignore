@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Conda
+conda-env/
+envs/
+
+# Docker
+docker_tools/
+*.tar
+
+# Test files
+test_alphafold/reports/
+test_alphafold/alphafold2_env_test/
+test_alphafold/alphafold3_test/
+test_alphafold/alphafold3_test_all/
+
+# Large files
+*.pdb
+*.sdf
+*.fasta
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
