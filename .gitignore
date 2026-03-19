@@ -32,3 +32,8 @@ Thumbs.db
 # IDE files
 .vscode/
 .idea/
+
+# SSH keys
+*.pub
+yes
+
